@@ -15,14 +15,18 @@
 - 🤖 I create AI automation workflows with n8n, including WhatsApp automation
 - 🌐 I practise Cisco networking with Packet Tracer and GNS3
 
-## 📌 Featured Projects
+## 📌 My Projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| **Patient Management System** | Manages patient records | Django, Tailwind CSS, Bootstrap |
-| **Car Rental Web App** | Web application for car rentals | ASP.NET Core, EF Core, SQL Server |
-| [**QR Restaurant Ordering**](https://hotel-smart-menu-kitchen.ai.studio) | Scan a table QR code, order, and send it to the kitchen | QR-based web app |
-| [**Networking Labs**](https://ccna-alpha.vercel.app/) | VLANs, OSPF, NAT, ACLs and more | Cisco Packet Tracer, GNS3 |
+| Project | About | Built with | Links |
+|---|---|---|---|
+| **Patient Management System** | Healthcare patient management with login | Django | [Code](https://github.com/cabdisalanxasan9-rgb/patients) |
+| **JannoFresh** | Secure vegetable shopping platform | Next.js, TypeScript, Node.js | [Code](https://github.com/cabdisalanxasan9-rgb/shopp) |
+| **ElectroHub Shop** | E-commerce with cart, checkout and admin dashboard | Laravel, PHP | [Code](https://github.com/cabdisalanxasan9-rgb/electronic3) · [Live](https://electronic3.vercel.app) |
+| **AI Network Lab Builder** | Networking lab tool | Python, Django | [Code](https://github.com/cabdisalanxasan9-rgb/ccna) · [Live](https://ccna-alpha.vercel.app/) |
+| **DefenseKit** | Security toolkit with an API console | Go, Docker | [Code](https://github.com/cabdisalanxasan9-rgb/go) |
+| **MarketApp** | Market web app | Angular | [Code](https://github.com/cabdisalanxasan9-rgb/angular) · [Live](https://angular-six-flax.vercel.app) |
+| **Portfolio** | My personal website | React, TypeScript | [Code](https://github.com/cabdisalanxasan9-rgb/Portfolio) · [Live](https://salan-portfolio.ai.studio) |
+| **QR Restaurant Ordering** | Scan a table QR code and order | QR-based web app | [Live](https://hotel-smart-menu-kitchen.ai.studio) |
 
 ## 🛠️ Tech Stack
 
